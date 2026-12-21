@@ -1,5 +1,7 @@
 # Expert Decision Replay Platform 🎯
 
+![ci](https://github.com/Padu28/Expert-Decision-Replay-Platform/actions/workflows/ci.yml/badge.svg)
+
 > **Centralized Enterprise Platform for Recording, Replaying, Governance, and Intelligence of Organizational Decisions.**
 
 ---
@@ -138,7 +140,7 @@ PROJECT_NAME="Expert Decision Replay Platform"
 API_V1_STR="/api/v1"
 
 # Security
-SECRET_KEY="supersecretkeyforjwttokengenerationthatisverylong123456"
+SECRET_KEY="replace-with-a-long-random-string"
 ALGORITHM="HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES=480
 

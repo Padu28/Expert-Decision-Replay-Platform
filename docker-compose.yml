@@ -12,7 +12,7 @@ services:
       - backend_db:/app/backend
       - shared_uploads:/app/uploads
     environment:
-      - SECRET_KEY=supersecretkeyforjwttokengenerationthatisverylong123456
+      - SECRET_KEY=${SECRET_KEY:-}
       - DATABASE_URL=sqlite:////app/backend/decisions.db
       - UPLOAD_DIR=/app/uploads
     restart: unless-stopped

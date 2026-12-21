@@ -1,9 +1,11 @@
 import os
+import secrets
 
 class Settings:
     PROJECT_NAME: str = "Expert Decision Replay Platform"
     API_V1_STR: str = "/api/v1"
-    SECRET_KEY: str = os.getenv("SECRET_KEY", "supersecretkeyforjwttokengenerationthatisverylong123456")
+    # Set SECRET_KEY in production. Without it, a random key is used and logins reset on restart.
+    SECRET_KEY: str = os.getenv("SECRET_KEY") or secrets.token_urlsafe(48)
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60 * 24 * 7  # 1 week
 

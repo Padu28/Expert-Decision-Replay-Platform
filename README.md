@@ -56,6 +56,26 @@ This platform provides a centralized, audited system to:
 
 ---
 
+## 📸 Screenshots
+
+**Decision Workspace:** every recorded decision with its category, status and owner, plus search and filters.
+
+![Decision Workspace](docs/screenshots/01-dashboard.png)
+
+**Document Repository:** supporting files attached to each decision.
+
+![Document Repository](docs/screenshots/02-documents.png)
+
+**Decision Reports:** totals for approved, rejected and pending decisions, with PDF and Excel export.
+
+![Decision Reports](docs/screenshots/03-decision-reports.png)
+
+**Audit Reports:** logins, new decisions, uploads, comments and approval actions taken from the audit log.
+
+![Audit Reports](docs/screenshots/04-audit-reports.png)
+
+---
+
 ## 🛠️ Technology Stack
 
 | Layer | Technology | Details |
